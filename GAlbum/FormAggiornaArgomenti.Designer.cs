@@ -28,28 +28,28 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.TreeNode treeNode37 = new System.Windows.Forms.TreeNode("Nodo1");
-            System.Windows.Forms.TreeNode treeNode38 = new System.Windows.Forms.TreeNode("Nodo2");
-            System.Windows.Forms.TreeNode treeNode39 = new System.Windows.Forms.TreeNode("Nodo5");
-            System.Windows.Forms.TreeNode treeNode40 = new System.Windows.Forms.TreeNode("Nodo4", new System.Windows.Forms.TreeNode[] {
-            treeNode39});
-            System.Windows.Forms.TreeNode treeNode41 = new System.Windows.Forms.TreeNode("Nodo3", new System.Windows.Forms.TreeNode[] {
-            treeNode40});
-            System.Windows.Forms.TreeNode treeNode42 = new System.Windows.Forms.TreeNode("Nodo0", new System.Windows.Forms.TreeNode[] {
-            treeNode37,
-            treeNode38,
-            treeNode41});
-            System.Windows.Forms.TreeNode treeNode43 = new System.Windows.Forms.TreeNode("Nodo1");
-            System.Windows.Forms.TreeNode treeNode44 = new System.Windows.Forms.TreeNode("Nodo2");
-            System.Windows.Forms.TreeNode treeNode45 = new System.Windows.Forms.TreeNode("Nodo5");
-            System.Windows.Forms.TreeNode treeNode46 = new System.Windows.Forms.TreeNode("Nodo4", new System.Windows.Forms.TreeNode[] {
-            treeNode45});
-            System.Windows.Forms.TreeNode treeNode47 = new System.Windows.Forms.TreeNode("Nodo3", new System.Windows.Forms.TreeNode[] {
-            treeNode46});
-            System.Windows.Forms.TreeNode treeNode48 = new System.Windows.Forms.TreeNode("Nodo0", new System.Windows.Forms.TreeNode[] {
-            treeNode43,
-            treeNode44,
-            treeNode47});
+            System.Windows.Forms.TreeNode treeNode1 = new System.Windows.Forms.TreeNode("Nodo1");
+            System.Windows.Forms.TreeNode treeNode2 = new System.Windows.Forms.TreeNode("Nodo2");
+            System.Windows.Forms.TreeNode treeNode3 = new System.Windows.Forms.TreeNode("Nodo5");
+            System.Windows.Forms.TreeNode treeNode4 = new System.Windows.Forms.TreeNode("Nodo4", new System.Windows.Forms.TreeNode[] {
+            treeNode3});
+            System.Windows.Forms.TreeNode treeNode5 = new System.Windows.Forms.TreeNode("Nodo3", new System.Windows.Forms.TreeNode[] {
+            treeNode4});
+            System.Windows.Forms.TreeNode treeNode6 = new System.Windows.Forms.TreeNode("Nodo0", new System.Windows.Forms.TreeNode[] {
+            treeNode1,
+            treeNode2,
+            treeNode5});
+            System.Windows.Forms.TreeNode treeNode7 = new System.Windows.Forms.TreeNode("Nodo1");
+            System.Windows.Forms.TreeNode treeNode8 = new System.Windows.Forms.TreeNode("Nodo2");
+            System.Windows.Forms.TreeNode treeNode9 = new System.Windows.Forms.TreeNode("Nodo5");
+            System.Windows.Forms.TreeNode treeNode10 = new System.Windows.Forms.TreeNode("Nodo4", new System.Windows.Forms.TreeNode[] {
+            treeNode9});
+            System.Windows.Forms.TreeNode treeNode11 = new System.Windows.Forms.TreeNode("Nodo3", new System.Windows.Forms.TreeNode[] {
+            treeNode10});
+            System.Windows.Forms.TreeNode treeNode12 = new System.Windows.Forms.TreeNode("Nodo0", new System.Windows.Forms.TreeNode[] {
+            treeNode7,
+            treeNode8,
+            treeNode11});
             this.splitContainer1B2 = new System.Windows.Forms.SplitContainer();
             this.groupBoxSmistare = new System.Windows.Forms.GroupBox();
             this.treeViewSmistare = new System.Windows.Forms.TreeView();
@@ -109,27 +109,27 @@
             this.groupBoxSmistare.Size = new System.Drawing.Size(450, 592);
             this.groupBoxSmistare.TabIndex = 0;
             this.groupBoxSmistare.TabStop = false;
-            this.groupBoxSmistare.Text = "Smistare";
+            this.groupBoxSmistare.Text = "Smistare (da dove preleva)";
             // 
             // treeViewSmistare
             // 
             this.treeViewSmistare.Dock = System.Windows.Forms.DockStyle.Fill;
             this.treeViewSmistare.Location = new System.Drawing.Point(3, 16);
             this.treeViewSmistare.Name = "treeViewSmistare";
-            treeNode37.Name = "Nodo1";
-            treeNode37.Text = "Nodo1";
-            treeNode38.Name = "Nodo2";
-            treeNode38.Text = "Nodo2";
-            treeNode39.Name = "Nodo5";
-            treeNode39.Text = "Nodo5";
-            treeNode40.Name = "Nodo4";
-            treeNode40.Text = "Nodo4";
-            treeNode41.Name = "Nodo3";
-            treeNode41.Text = "Nodo3";
-            treeNode42.Name = "Nodo0";
-            treeNode42.Text = "Nodo0";
+            treeNode1.Name = "Nodo1";
+            treeNode1.Text = "Nodo1";
+            treeNode2.Name = "Nodo2";
+            treeNode2.Text = "Nodo2";
+            treeNode3.Name = "Nodo5";
+            treeNode3.Text = "Nodo5";
+            treeNode4.Name = "Nodo4";
+            treeNode4.Text = "Nodo4";
+            treeNode5.Name = "Nodo3";
+            treeNode5.Text = "Nodo3";
+            treeNode6.Name = "Nodo0";
+            treeNode6.Text = "Nodo0";
             this.treeViewSmistare.Nodes.AddRange(new System.Windows.Forms.TreeNode[] {
-            treeNode42});
+            treeNode6});
             this.treeViewSmistare.Size = new System.Drawing.Size(444, 573);
             this.treeViewSmistare.TabIndex = 0;
             this.treeViewSmistare.AfterSelect += new System.Windows.Forms.TreeViewEventHandler(this.treeViewSmistare_AfterSelect);
@@ -144,27 +144,27 @@
             this.groupBoxArgomenti.Size = new System.Drawing.Size(436, 592);
             this.groupBoxArgomenti.TabIndex = 2;
             this.groupBoxArgomenti.TabStop = false;
-            this.groupBoxArgomenti.Text = "Smistare-Argomenti";
+            this.groupBoxArgomenti.Text = "Smistare-Argomenti (dove assegna)";
             // 
             // treeViewSmistati
             // 
             this.treeViewSmistati.Dock = System.Windows.Forms.DockStyle.Fill;
             this.treeViewSmistati.Location = new System.Drawing.Point(3, 16);
             this.treeViewSmistati.Name = "treeViewSmistati";
-            treeNode43.Name = "Nodo1";
-            treeNode43.Text = "Nodo1";
-            treeNode44.Name = "Nodo2";
-            treeNode44.Text = "Nodo2";
-            treeNode45.Name = "Nodo5";
-            treeNode45.Text = "Nodo5";
-            treeNode46.Name = "Nodo4";
-            treeNode46.Text = "Nodo4";
-            treeNode47.Name = "Nodo3";
-            treeNode47.Text = "Nodo3";
-            treeNode48.Name = "Nodo0";
-            treeNode48.Text = "Nodo0";
+            treeNode7.Name = "Nodo1";
+            treeNode7.Text = "Nodo1";
+            treeNode8.Name = "Nodo2";
+            treeNode8.Text = "Nodo2";
+            treeNode9.Name = "Nodo5";
+            treeNode9.Text = "Nodo5";
+            treeNode10.Name = "Nodo4";
+            treeNode10.Text = "Nodo4";
+            treeNode11.Name = "Nodo3";
+            treeNode11.Text = "Nodo3";
+            treeNode12.Name = "Nodo0";
+            treeNode12.Text = "Nodo0";
             this.treeViewSmistati.Nodes.AddRange(new System.Windows.Forms.TreeNode[] {
-            treeNode48});
+            treeNode12});
             this.treeViewSmistati.Size = new System.Drawing.Size(430, 573);
             this.treeViewSmistati.TabIndex = 0;
             this.treeViewSmistati.AfterSelect += new System.Windows.Forms.TreeViewEventHandler(this.treeViewSmistati_AfterSelect);

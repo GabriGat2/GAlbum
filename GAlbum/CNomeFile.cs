@@ -391,7 +391,7 @@ namespace GAlbum
             Popola();
 
             return GstErrori.EErrore.E0000_OK;
-        }
+        }      
         /// <summary>
         /// Set del pathArchivio
         /// </summary>

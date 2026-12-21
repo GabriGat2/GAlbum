@@ -1179,14 +1179,9 @@ namespace GAlbum
             CNomeFile fileCopia = new CNomeFile(PathArchivioAttivo);
             CNomeFile fileDuplica = new CNomeFile(PathArchivioAttivo);
 
-            CNomeFile fileArgomenti = new CNomeFile(PathArchivioAttivo);
             CNomeFile fileTrovato = new CNomeFile(PathArchivioAttivo);
             CNomeFile fileDstArgomento = new CNomeFile(PathArchivioAttivo);
 
-            // inizializza parzialmente il path del file Argomenti
-            esito = fileArgomenti.SetPathArchivio(pathArchivioArgomenti);
-            if (esito != GstErrori.EErrore.E0000_OK)
-                return esito;
 
             // Elabora ogni file contenuto nella lista
             foreach (var pathFile in listaPathFile)
@@ -1216,7 +1211,7 @@ namespace GAlbum
                 fileDuplica.DirArchivio = prefissoDuplica + fileDuplica.DirArchivio;
 
                 // Esegue la ricerca del file con lo stesso nome e qualsiasi esensione
-                string [] listaPathFileTrovati = fileArgomenti.TrovaFile2(fileSrcRicerca, fileArgomenti.PathArchivio);
+                string[] listaPathFileTrovati = fileSrc.TrovaFile2(fileSrcRicerca, pathArchivioArgomenti);
 
                 // verifica la dimensione della lista
                 if (listaPathFileTrovati.Length == 0)
